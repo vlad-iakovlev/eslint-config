@@ -19,18 +19,18 @@
     "prettier:ci": "prettier --check '**/*.(ts|js|md|json)'"
   },
   "dependencies": {
-    "@eslint-react/eslint-plugin": "^5.30.6",
+    "@eslint-react/eslint-plugin": "^5.30.7",
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "^16.4.6",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-jsx-a11y-x": "^0.2.0",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
-    "@types/node": "^24.19.2",
-    "eslint": "^10.15.0",
-    "grammy": "^1.46.0",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "grammy": "^1.48.0",
     "jiti": "^2.7.0",
     "prettier": "^3.10.1",
     "prettier-plugin-packagejson": "^3.1.0",
